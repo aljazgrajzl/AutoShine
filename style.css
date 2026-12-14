@@ -281,3 +281,26 @@ footer p {
     background: #e8eff8;
     color: #1557a0;
 }
+
+/* Oblikovanje strani za povprasevanje */
+
+.reservation-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.reservation-form {
+    min-width: 0;
+}
+
+.form-group {
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .reservation-layout {
+        grid-template-columns: 1fr;
+    }
+}
