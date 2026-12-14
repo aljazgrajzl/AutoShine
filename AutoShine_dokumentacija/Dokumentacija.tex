@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[margin=25mm]{geometry}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{5cm}
+{\Huge\bfseries AutoShine\par}
+\vspace{1cm}{\Large Dokumentacija spletne strani\par}
+\vspace{2cm}Aljaž Grajžl in David Lazić\par
+\vfill December 2026
+\end{titlepage}
+\section{Opis projekta}
+AutoShine je spletna stran za predstavitev storitev profesionalne nege avtomobilov, okvirnih cen in oddajo povpraševanja za termin. Spletna stran vsebuje tri medsebojno povezane strani.
+\section{Spletne strani}
+Domača stran (slika~\ref{fig:domov}) predstavlja podjetje in glavne storitve. Stran s storitvami in cenikom (slika~\ref{fig:storitve}) prikazuje štiri storitve, njihov opis in okvirne cene. Obrazec za povpraševanje (slika~\ref{fig:obrazec}) omogoča vnos imena, e-pošte, telefona, storitve, datuma, ure in opomb. Oddaja obrazca ne potrdi termina.
+\section{Tehnologije in struktura}
+Uporabljeni so HTML, CSS in JavaScript ter Git, GitHub, GitHub Actions in GitHub Pages. Glavne datoteke so:
+\begin{itemize}
+\item \texttt{index.html} -- domača stran;
+\item \texttt{storitve.html} -- storitve in cenik;
+\item \texttt{rezervacija.html} -- obrazec;
+\item \texttt{style.css} -- skupno oblikovanje;
+\item \texttt{slike/avtomobil.jpg} -- fotografija avtomobila;
+\item \texttt{.github/workflows/deploy.yml} -- samodejna objava;
+\item \texttt{README.md} -- opis in povezava do objave.
+\end{itemize}
+\section{Zagon in uporaba}
+Repozitorij: \url{https://github.com/aljazgrajzl/AutoShine}
+
+Objavljena stran: \url{https://aljazgrajzl.github.io/AutoShine/}
+
+Za lokalni zagon v PowerShellu izvedemo:
+\begin{verbatim}
+git clone https://github.com/aljazgrajzl/AutoShine.git
+cd AutoShine
+Start-Process .\index.html
+\end{verbatim}
+V navigaciji izberemo želeno stran. V ceniku izberemo storitev, nato odpremo obrazec, izpolnimo obvezna polja in kliknemo Pošlji povpraševanje. Preverjanje obveznih polj deluje. Pravilno izpolnjen obrazec prikaže obvestilo (slika~\ref{fig:test}). Dejanski prenos podatkov in potrjevanje termina še nista omogočena.
+\clearpage
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{domov.png}
+\caption{Domača stran AutoShine}\label{fig:domov}
+\end{figure}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{storitve.png}
+\caption{Storitve in cenik}\label{fig:storitve}
+\end{figure}
+\clearpage
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{povprasevanje.png}
+\caption{Obrazec za povpraševanje}\label{fig:obrazec}
+\end{figure}
+\begin{figure}[ht]
+\centering\includegraphics[width=.65\linewidth]{test.png}
+\caption{Obvestilo po pravilnem izpolnjevanju obrazca}\label{fig:test}
+\end{figure}
+\end{document}
