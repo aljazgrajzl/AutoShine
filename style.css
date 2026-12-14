@@ -239,3 +239,45 @@ footer p {
         height: 230px;
     }
 }
+
+/* Oblikovanje strani s storitvami in cenikom */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.price-table th {
+    background: #e8eff8;
+}
+
+.price-table td:last-child {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.price-note {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.btn-primary {
+    background: #1557a0;
+    color: white;
+}
+
+.btn-secondary {
+    background: white;
+    color: #1557a0;
+    border: 1px solid #1557a0;
+}
+
+.btn-secondary:hover {
+    background: #e8eff8;
+    color: #1557a0;
+}
