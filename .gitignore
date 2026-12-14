@@ -1,0 +1,21 @@
+# Sistemske datoteke
+.DS_Store
+Thumbs.db
+
+# Nastavitve urejevalnikov
+.vscode/
+.idea/
+*.swp
+
+# Pomozne LaTeX datoteke
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
