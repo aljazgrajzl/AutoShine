@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Povpraševanje za termin | AutoShine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">AutoShine</a>
+
+            <nav>
+                <a href="index.html">Domov</a>
+                <a href="storitve.html">Storitve in cenik</a>
+                <a href="rezervacija.html" class="active" aria-current="page">Povpraševanje</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <h1>Povpraševanje za termin</h1>
+
+        <p>
+            Izberite storitev in predlagajte datum ter uro.
+            Polja z * so obvezna.
+        </p>
+
+        <div class="reservation-layout">
+
+            <form id="reservation-form" class="reservation-form" method="post">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="ime">Ime in priimek *</label>
+                        <input type="text" id="ime" name="ime"
+                               placeholder="Vnesite ime in priimek" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-pošta *</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="ime@primer.si" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefon">Telefon</label>
+                        <input type="tel" id="telefon" name="telefon"
+                               placeholder="Vnesite telefonsko številko">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="storitev">Storitev *</label>
+                        <select id="storitev" name="storitev" required>
+                            <option value="">Izberite storitev</option>
+                            <option value="Zunanje pranje">Zunanje pranje</option>
+                            <option value="Čiščenje notranjosti">Čiščenje notranjosti</option>
+                            <option value="Globinsko čiščenje">Globinsko čiščenje</option>
+                            <option value="Celovita nega">Celovita nega</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="datum">Želeni datum *</label>
+                        <input type="date" id="datum" name="datum" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ura">Želena ura *</label>
+                        <input type="time" id="ura" name="ura" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="opombe">Opombe</label>
+                        <textarea id="opombe" name="opombe" rows="4"
+                                  placeholder="Podatki o vozilu ali dodatne želje"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="buttons">
+                    <button type="submit" class="btn btn-primary">
+                        Pošlji povpraševanje
+                    </button>
+
+                    <a href="storitve.html" class="btn btn-secondary">
+                        Nazaj na cenik
+                    </a>
+                </div>
+
+                <p id="form-message" role="status" hidden></p>
+
+            </form>
+
+            <aside class="info-box">
+                <h2>Kako se dogovorimo za termin?</h2>
+
+                <p>
+                    <strong>Oddaja obrazca ne potrdi rezervacije.</strong>
+                </p>
+
+                <p>
+                    Preverili bomo razpoložljivost in vam po e-pošti
+                    sporočili, ali je termin prost.
+                </p>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div>
+                <strong>AutoShine</strong>
+                <p>Nega vozil</p>
+            </div>
+
+            <nav>
+                <a href="index.html">Domov</a>
+                <a href="storitve.html">Storitve in cenik</a>
+                <a href="rezervacija.html" class="active" aria-current="page">Povpraševanje</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById("reservation-form");
+        const message = document.getElementById("form-message");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            message.textContent =
+                "Obrazec je pravilno izpolnjen. " +
+                "Pošiljanje povpraševanja trenutno še ni omogočeno. " +
+                "Termin ni potrjen.";
+
+            message.hidden = false;
+        });
+    </script>
+
+</body>
+</html>
